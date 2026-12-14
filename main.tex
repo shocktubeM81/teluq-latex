@@ -1,0 +1,126 @@
+\documentclass[12pt,letterpaper]{article}
+
+% =========================================================
+% Packages et styles
+% =========================================================
+
+\PassOptionsToPackage{lang-warn=false}{datatool-base}
+
+\usepackage{styles/teluq}
+\usepackage{styles/teluqcode}
+\usepackage{titlesec}
+\usepackage{titletoc}
+
+% =========================================================
+% Titres et table des matières
+% =========================================================
+
+% Masquer le numéro devant les titres de section.
+% Pratique pour des titres comme « Question 1 ».
+\titleformat{\section}
+    {\normalfont\Large\bfseries}
+    {}
+    {0pt}
+    {}
+
+% Masquer les numéros des sections dans la table des matières.
+\titlecontents{section}
+    [-1em]
+    {\addvspace{1.5em}\bfseries}
+    {}
+    {}
+    {\titlerule*[0.5pc]{.}\contentspage}
+
+% Conserver les numéros des sous-sections.
+\titlecontents{subsection}
+    [3em]
+    {}
+    {\contentslabel{2.5em}}
+    {}
+    {\titlerule*[0.5pc]{.}\contentspage}
+
+% =========================================================
+% Métadonnées à personnaliser
+% =========================================================
+
+\newcommand{\sigleduCours}{ABC~1234}
+\newcommand{\titreduCours}{Titre du cours}
+\newcommand{\titreduDocument}{Titre du document}
+\newcommand{\soustitreduDocument}{Sous-titre du document}
+\newcommand{\auteur}{Prénom Nom}
+\newcommand{\auteursCourt}{\auteur}
+\newcommand{\professeur}{Prénom Nom}
+\newcommand{\numeroEtudiant}{00000000}
+\newcommand{\codePermanent}{AAAA00000000}
+\newcommand{\universite}{TÉLUQ}
+
+% Date de remise : année, mois, jour.
+\setduedate{2026}{12}{14}
+
+% Métadonnées du PDF.
+\hypersetup{
+    pdftitle={\titreduDocument},
+    pdfauthor={\auteur},
+    pdfsubject={\sigleduCours{} - \titreduCours},
+    pdflang={fr-CA},
+    linktoc=all,
+}
+
+% =========================================================
+% Document
+% =========================================================
+
+\begin{document}
+
+\pagestyle{plain}
+
+% ---------------------------------------------------------
+% Page titre
+% ---------------------------------------------------------
+
+\hypersetup{pageanchor=false}
+
+\begin{titlepage}
+    \centering
+
+    {\Large \sigleduCours\\\titreduCours}
+    \vfill
+
+    {\LARGE \textbf{\titreduDocument}\par}
+    \medskip
+    {\Large \soustitreduDocument\par}
+    \vfill
+
+    \begin{tabular}{ll}
+        \textbf{Prénom et nom :}  & \auteur        \\[0.4cm]
+        \textbf{Date de remise :} & \dateremise    \\[0.4cm]
+        \textbf{Code permanent :} & \codePermanent \\[0.4cm]
+        \textbf{Professeur :}     & \professeur
+    \end{tabular}
+    \vfill
+
+    {\Large \universite}
+\end{titlepage}
+
+\hypersetup{pageanchor=true}
+
+% ---------------------------------------------------------
+% Table des matières — décommenter au besoin
+% ---------------------------------------------------------
+
+% \tableofcontents
+% \clearpage
+
+% ---------------------------------------------------------
+% Contenu du document
+% ---------------------------------------------------------
+
+% Rédiger le contenu ici.
+
+% ---------------------------------------------------------
+% Bibliographie — décommenter au besoin après configuration
+% ---------------------------------------------------------
+
+% \printbibliography
+
+\end{document}
