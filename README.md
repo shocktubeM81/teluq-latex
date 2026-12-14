@@ -64,3 +64,8 @@ Les corrections et suggestions d’amélioration sont les bienvenues.
     caption={Classe Cercle},
 ]{src/modifs/Cercle.java}
 ```
+## Projet connexe
+
+Je maintiens également un modèle plus élaboré pour mes rapports
+en génie à l’UQAT :
+[uqat-genie-latex](https://github.com/shocktubeM81/uqat-genie-latex).
