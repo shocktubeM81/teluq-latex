@@ -58,7 +58,9 @@ autorisés par la personne responsable du cours.
 Le modèle évoluera selon mes besoins et les cours suivis.
 Les corrections et suggestions d’amélioration sont les bienvenues.
 
-## Projet connexe
-
-Je maintiens également un modèle plus élaboré pour mes rapports
-en génie à l’UQAT : `uqat-genie-latex`.
+```latex
+\lstinputlisting[
+    style=javastyle,
+    caption={Classe Cercle},
+]{src/modifs/Cercle.java}
+```
