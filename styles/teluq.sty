@@ -45,19 +45,9 @@
 \RequirePackage{xcolor}     % gestion des couleurs
 \RequirePackage{fancyhdr}   % en-têtes et pieds de page personnalisés
 
-\definecolor{uqatorange}{RGB}{230,97,0} % couleur orange UQAT
-
 % Traits haut bas
 \renewcommand{\headrulewidth}{1pt}
 \renewcommand{\footrulewidth}{1pt}
-
-% Couleur des lignes
-\renewcommand{\headrule}{%
-	{\color{uqatorange}\hrule width\headwidth height\headrulewidth \vskip-\headrulewidth}
-}
-\renewcommand{\footrule}{%
-	{\color{uqatorange}\hrule width\headwidth height\footrulewidth \vskip-\footrulewidth}
-}
 
 % Style principal recto simple
 \fancypagestyle{main}{%
@@ -165,7 +155,7 @@
 \RequirePackage{titlesec}   % personnalisation des titres de sections
 \RequirePackage{chngcntr}   % numérotation des figures/tableaux/équations par section
 
-%\counterwithin{figure}{section} % <--- Commenter pour numérotation continue 
+%\counterwithin{figure}{section} % <--- Commenter pour numérotation continue
 %\counterwithin{table}{section}
 %\numberwithin{equation}{section}
 
@@ -260,7 +250,7 @@
 	references   = {Références},
 	in           = {dans},          % Pour article dans une publication
 	backrefpage  = {cité à la p.},  % Pour backref
-	backrefpages = {cité aux p.},   
+	backrefpages = {cité aux p.},
 	volume       = {volume},
 	volumes      = {volumes},
 	jourvol      = {vol.},
@@ -280,7 +270,7 @@
 \RequirePackage[acronym,nomain,nonumberlist]{glossaries} % glossaire et acronymes
 \RequirePackage{enumitem}   % contrôle fin des listes
 
-% \makeglossaries % <-- Déplacé dans main. 
+% \makeglossaries % <-- Déplacé dans main.
 
 \newglossarystyle{compactlist}{%
 	\setglossarystyle{list}%

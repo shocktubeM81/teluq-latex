@@ -11,6 +11,13 @@
 \RequirePackage{needspace}
 \RequirePackage{accsupp}
 
+% Numéros visibles, mais exclus de la copie.
+\newcommand{\numerononcopiable}[1]{%
+    \BeginAccSupp{method=escape,ActualText={}}%
+    #1%
+    \EndAccSupp{}%
+}
+
 % =========================================================
 % Noms français
 % =========================================================
