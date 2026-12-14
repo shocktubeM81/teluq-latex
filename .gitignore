@@ -1,0 +1,61 @@
+# Fichiers temporaires LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.lol
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.dvi
+*.xdv
+
+# Bibliographie
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+
+# Pièces jointes au PDF (attachfile2)
+*.atfi
+
+# Index et glossaires
+*.idx
+*.ilg
+*.ind
+*.ist
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.glsdefs
+
+# Dossiers de compilation
+/build/
+/out/
+/_output/
+_minted*/
+*.pyg
+
+# Sauvegardes des éditeurs
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+
+# Fichiers Java compilés
+*.class
+
+# Fichiers du système
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Documents PDF générés
+*.pdf
